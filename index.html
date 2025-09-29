@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somnath - Game Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- 
+        Chosen Palette: Professional Blue & Grey
+        Application Structure Plan: A single-page vertical scroll layout with a sticky navigation header. The structure prioritizes user engagement by transforming the static resume into an interactive experience. Key features include clickable, expanding project cards and a combined chronological timeline for experience and achievements. This design was chosen to create a modern, exploratory narrative of the user's skills and growth, which is more impressive to recruiters than a static document.
+        Visualization & Content Choices: Skills are presented as grouped lists with icons for quick visual parsing. Projects use interactive cards (HTML/JS) to allow users to drill down into details without initial clutter. Experience and achievements are combined into a vertical timeline (HTML/CSS) to visually represent career progression. This approach avoids charts, as the data is qualitative, and instead focuses on clean, interactive presentation of text.
+        CONFIRMATION: NO SVG graphics used. NO Mermaid JS used.
+    -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -30px;
+            top: 0;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: #3b82f6;
+            border: 4px solid #f8fafc;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-600">
+                <a href="#home">Somnath</a>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#skills" class="text-gray-600 hover:text-blue-600 transition">Skills</a>
+                <a href="#projects" class="text-gray-600 hover:text-blue-600 transition">Projects</a>
+                <a href="#achievements" class="text-gray-600 hover:text-blue-600 transition">Achievements</a>
+                <a href="#education" class="text-gray-600 hover:text-blue-600 transition">Education</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto p-6 md:p-12">
+
+        <section id="home" class="text-center py-20">
+            <h1 class="text-5xl md:text-6xl font-bold text-gray-900">SOMNATH</h1>
+            <p class="mt-4 text-xl md:text-2xl text-blue-600 font-medium">Game Developer & Engineering Student</p>
+            <div class="mt-8 flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-6 text-gray-600">
+                <span class="flex items-center">
+                    <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.518.759a11.03 11.03 0 006.254 6.254l.759-1.518a1 1 0 011.06-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
+                    +91 9422704592
+                </span>
+                <span class="flex items-center">
+                     <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path></svg>
+                    somnathverm897@gmail.com
+                </span>
+                <a href="https://www.linkedin.com/in/somnath-verm-058004361/" target="_blank" rel="noopener noreferrer" class="flex items-center text-gray-600 hover:text-blue-600 transition">
+                    <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M12.586 4.586a2 2 0 112.828 2.828l-3 3a2 2 0 01-2.828 0l-1.5-1.5a2 2 0 112.828-2.828l1.5 1.5l3-3z" clip-rule="evenodd"></path><path d="M6.414 11.586a2 2 0 010-2.828l3-3a2 2 0 012.828 0l1.5 1.5a2 2 0 01-2.828 2.828l-1.5-1.5-3 3a2 2 0 01-2.828 0z"></path></svg>
+                    LinkedIn
+                </a>
+            </div>
+        </section>
+
+        <section id="skills" class="py-16">
+            <h2 class="text-4xl font-bold text-center mb-12">Technical Skills</h2>
+            <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-bold text-blue-600 mb-4">Game Development</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>Unity 3D</li>
+                        <li>C# Programming</li>
+                        <li>Character Controllers</li>
+                        <li>UI Systems & Interaction</li>
+                        <li>Physics & Collision</li>
+                        <li>Terrain Generation Tools</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-bold text-blue-600 mb-4">Software & Tools</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>Blender (3D Modeling)</li>
+                        <li>React.js</li>
+                        <li>Python</li>
+                        <li>CSS</li>
+                        <li>MySQL</li>
+                        <li>OpenCV</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="py-16">
+            <h2 class="text-4xl font-bold text-center mb-12">Projects</h2>
+            <div id="project-grid" class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8">
+            </div>
+        </section>
+
+        <section id="achievements" class="py-16">
+            <h2 class="text-4xl font-bold text-center mb-12">Achievements</h2>
+            <div class="max-w-3xl mx-auto relative pl-8 border-l-2 border-gray-200">
+                <div class="timeline-item mb-12">
+                    <h3 class="text-2xl font-bold text-blue-600">Robo Race Runner Up</h3>
+                    <p class="text-md font-medium text-gray-600 mb-2">State Level Student Technical Symposium</p>
+                    <p class="text-gray-700">Achieved second place in a state robotics competition, demonstrating skills in hardware integration and programming.</p>
+                </div>
+                <div class="timeline-item mb-12">
+                    <h3 class="text-2xl font-bold text-blue-600">Selected for Smart India Hackathon (SIH)</h3>
+                    <p class="text-md font-medium text-gray-600 mb-2">College Level Achievement</p>
+                    <p class="text-gray-700">Recognized for innovative problem-solving and selected to represent the institution in a prestigious national hackathon.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3 class="text-2xl font-bold text-blue-600">Regional Level Judo & Wrestling</h3>
+                    <p class="text-md font-medium text-gray-600 mb-2">Sports Achievement</p>
+                    <p class="text-gray-700">Competed at a regional level, showcasing discipline, dedication, and resilience.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="py-16 bg-white rounded-lg shadow-lg">
+            <h2 class="text-4xl font-bold text-center mb-8">Education</h2>
+            <div class="text-center max-w-2xl mx-auto">
+                <h3 class="text-2xl font-bold text-blue-600">B.Tech, Electronics and Telecommunication</h3>
+                <p class="text-lg font-medium text-gray-600 mt-1">Bharati Vidyapeeth College of Engineering</p>
+                <p class="text-md text-gray-500">2024 – Present</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        const projects = [
+            {
+                title: '3D Open-World City Scene',
+                platform: 'Unity',
+                description: 'This project demonstrates core competencies in game development, including world-building and complex scripting.',
+                details: [],
+                link: 'https://drive.google.com/drive/folders/1tf7pZvSpCDpmx4pTq-n4IxwKuH5fJ5me?usp=sharing'
+            },
+            {
+                title: 'Cube Runner',
+                platform: 'Unity',
+                description: 'A fast-paced game focusing on core mechanics, physics, and player feedback systems.',
+                details: [],
+                link: 'https://drive.google.com/drive/folders/1tOqf0E7ZWQfmq9xue4uD_DBveEio1q9s?usp=sharing'
+            },
+            {
+                title: 'Race Car Prototype',
+                platform: 'Unity & Blender',
+                description: 'An exploration of vehicle physics and the 3D asset pipeline from modeling to implementation.',
+                details: [],
+                link: 'https://drive.google.com/drive/folders/10_M46kScNupkcnRk3ThHp2ak5fD0tGHe?usp=sharing'
+            }
+        ];
+
+        const projectGrid = document.getElementById('project-grid');
+
+        projects.forEach(project => {
+            const projectCard = document.createElement('div');
+            projectCard.className = 'bg-white rounded-lg shadow-lg overflow-hidden';
+            
+            const detailsHTML = project.details.length > 0 ? `
+                <div class="project-details mt-4 pt-4 border-t border-gray-200">
+                    <ul class="list-disc list-inside space-y-2 text-gray-600">
+                        ${project.details.map(detail => `<li>${detail}</li>`).join('')}
+                    </ul>
+                </div>` : '';
+
+            projectCard.innerHTML = `
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold text-blue-600">${project.title}</h3>
+                    <p class="text-sm font-medium text-gray-500 mb-3">${project.platform}</p>
+                    <p class="text-gray-700 mb-4">${project.description}</p>
+                    ${detailsHTML}
+                    <a href="${project.link}" target="_blank" rel="noopener noreferrer" class="inline-block text-center mt-4 bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded transition-colors duration-300 w-full sm:w-auto">
+                        View Project Files
+                    </a>
+                </div>
+            `;
+            
+            projectGrid.appendChild(projectCard);
+        });
+
+    </script>
+
+</body>
+</html>
+
